@@ -1,175 +1,132 @@
-# Hola, soy Valentino Farías 👋
+# ¡Hola! Soy Valentino Farías 👋
 
-Desarrollador Full Stack especializado en la construcción de aplicaciones web, plataformas SaaS y productos digitales. Me enfoco en transformar necesidades de negocio en soluciones tecnológicas escalables, participando tanto en el desarrollo técnico como en la definición de producto, arquitectura y comunicación con stakeholders.
+**Desarrollador Full Stack** · Construyo soluciones digitales para problemas reales.
 
-Actualmente estudio Ingeniería en Sistemas de Información en la UTN FRRe y trabajo en proyectos donde colaboro directamente con clientes, emprendedores y equipos multidisciplinarios para llevar ideas desde la etapa de definición hasta producción.
+Desarrollo aplicaciones web, sistemas de gestión y plataformas de ecommerce. Me involucro en cada etapa del proyecto: entender qué necesita el cliente, analizar el problema, diseñar la solución, desarrollarla y llevarla a producción.
 
----
+Estudio Ingeniería en Sistemas de Información en la UTN FRRe y vivo en Resistencia, Chaco, Argentina.
 
-## 🚀 Sobre mí
+## 🎯 ¿En qué puedo aportar?
 
-* 💻 Desarrollo aplicaciones web modernas utilizando React, Next.js, Node.js y TypeScript.
-* ⚙️ Experiencia construyendo plataformas SaaS, e-commerce, landing pages y MVPs.
-* 🏗️ Interés por la arquitectura de software, diseño de bases de datos y desarrollo backend.
-* 🤝 Experiencia trabajando con clientes, relevando requerimientos y definiendo soluciones técnicas.
-* 📈 Orientado a la construcción de productos digitales que generen impacto real.
-* 📚 Aprendizaje continuo y adaptación a nuevas tecnologías.
+- **Desarrollo Full Stack:** aplicaciones web completas, desde la interfaz hasta la lógica de negocio y los datos.
+- **Sistemas de gestión:** operaciones, usuarios, inventario, ventas y procesos internos.
+- **Ecommerce:** tiendas online, catálogos, carritos de compra y paneles de administración.
+- **Backend e integraciones:** autenticación, permisos, servicios externos y automatización.
+- **Análisis de requerimientos:** definición de funcionalidades y diseño de soluciones.
 
----
+## 🛠️ Tecnologías
 
-## 🛠️ Stack Tecnológico
+| Área | Herramientas |
+| --- | --- |
+| Frontend | React · Next.js · TypeScript · Tailwind CSS |
+| Backend y datos | Node.js · TypeORM · Prisma · PostgreSQL · Supabase · S3 |
+| Integraciones | Ualá · Resend · Mailjet · Discord · Patreon · Web Bluetooth |
+| Testing y gestión | Vitest · Scrum |
 
-### Frontend
+Uso herramientas de IA como apoyo para investigar, evaluar alternativas y resolver dudas técnicas, siempre como complemento de mi criterio.
 
-* React
-* Next.js
-* TypeScript
-* Tailwind CSS
+## 🚀 Proyectos destacados
 
-### Backend
+### 💎 Elnath Joyas
 
-* Node.js
-* Express.js
-* APIs REST
-* Autenticación y autorización
+**Sistema de gestión comercial y ecommerce para una joyería.**
 
-### Bases de Datos
+🌐 [elnathjoyas.com.ar](https://elnathjoyas.com.ar)
 
-* PostgreSQL
-* Supabase
-* Prisma ORM
+Integra la tienda online con la operación diaria del negocio: productos, ventas e inventario en un mismo entorno.
 
-### Herramientas
+- **Punto de venta:** búsqueda por nombre o código, lectura de códigos de barras, descuentos y medios de pago.
+- **Inventario:** entradas, salidas, ajustes, conteos, historial de movimientos y alertas de stock bajo.
+- **Administración:** productos, categorías, precios, clientes, usuarios, roles y permisos.
+- **Etiquetas:** impresión con códigos de barras en una Niimbot D110 mediante Web Bluetooth.
+- **Tienda online:** catálogo, fichas de producto y carrito, con envío del pedido por WhatsApp.
 
-* Git & GitHub
-* Vercel
-* Scrum
-* ClickUp
+**Desafío principal:** que el local y la tienda online compartan la misma información, sin duplicar datos ni mantener inventarios separados.
 
----
+`Next.js` `React` `TypeScript` `TypeORM` `PostgreSQL` `Supabase` `Tailwind CSS` `Vitest`
 
-# 📌 Proyectos Destacados
+### 🏷️ El Mercader · En desarrollo
 
-## MammaSoul
+**Sistema de sellos**
 
-🌐 https://mammasoul.com
+Ecosistema en construcción para reunir sellos personalizados, catálogo y pedidos en una misma plataforma B2B, conectando puntos de venta con un taller central.
 
-Plataforma e-commerce desarrollada para una marca de marroquinería ecológica.
+- **Implementado:** autenticación propia, roles (administrador, taller y punto de venta), recuperación de contraseña y diseño de la base de datos.
+- **En prototipo:** editor visual de sellos.
+- **Próximas etapas:** catálogo, gestión de pedidos, producción en taller, comisiones y despachos.
 
-### Mi participación
+**Desafío principal:** operar con múltiples puntos de venta, separando la información según los permisos de cada uno y centralizando la gestión.
 
-* Desarrollo Full Stack de la plataforma desde cero.
-* Diseño de arquitectura y estructura de datos.
-* Implementación de catálogo de productos, carrito de compras y checkout.
-* Desarrollo de panel administrativo y sistema de autenticación.
-* Integración con Mercado Pago, Ualá y Resend.
-* Optimización SEO y evolución continua del producto.
+`Next.js` `TypeScript` `TypeORM` `PostgreSQL` `Tailwind CSS` `Resend`
 
-**Tecnologías:** Next.js, Node.js, TypeScript, Supabase, PostgreSQL.
+### 🌿 MammaSoul
 
----
+**Ecommerce para una marca de marroquinería ecológica.**
 
-## Albion Printer
+🌐 [mammasoul.com](https://mammasoul.com)
 
-🌐 https://albionprinter.com
+- **Tienda online:** catálogo por categorías, productos destacados, galería de imágenes y carrito persistente.
+- **Compra:** integración de checkout con Ualá (compras desactivadas por el momento), registro de datos del comprador y control de stock.
+- **Contacto:** formulario con envío de correos mediante Resend.
+- **Panel administrativo:** inicio de sesión y gestión de productos, categorías, imágenes y visitantes.
+- **Evolución:** el backend, originalmente separado, se unificó dentro de Next.js.
 
-Plataforma SaaS para jugadores de Albion Online que automatiza procesos relacionados con suscripciones, acceso y gestión de información.
+`Next.js` `TypeScript` `TypeORM` `PostgreSQL` `Tailwind CSS` `TanStack Query` `Zod` `Ualá` `Resend`
 
-### Mi participación
+### 🚀 TC Summit
 
-* Desarrollo Backend y consultoría técnica.
-* Diseño de arquitectura y estructura de base de datos.
-* Implementación de autenticación con Discord y Supabase.
-* Integración con Patreon, Discord Bots y Webhooks.
-* Definición de flujos de monetización y control de acceso.
-* Asesoramiento sobre desarrollo asistido por IA y mejora de calidad técnica.
+**Sitio web del TechnoCrypto Summit 2027, un evento de ciencia y tecnología en Resistencia, Chaco · Mi primer proyecto real.**
 
-**Tecnologías:** Next.js, TypeScript y Supabase.
+🌐 [tcsummit.net](https://tcsummit.net)
 
----
+- **Contenido:** secciones de speakers, hackathon, expo, estudiantes y hoja de ruta.
+- **Contacto:** formularios para asistentes, empresas e instituciones, con envío de correos mediante Mailjet.
+- **Experiencia visual:** video de portada y animaciones.
 
-## Edualde
+`Next.js` `React` `TypeScript` `Tailwind CSS` `Framer Motion` `Zod` `Mailjet`
 
-Plataforma educativa orientada al seguimiento académico y reducción de la deserción estudiantil.
+### ⚔️ Albion Printer
 
-### Mi participación
+**Plataforma SaaS para jugadores de Albion Online que automatiza suscripciones, accesos y gestión de información.**
 
-* Definición de MVP y alcance funcional.
-* Relevamiento y análisis de requerimientos.
-* Creación de historias de usuario.
-* Gestión de backlog y planificación Scrum.
-* Coordinación entre stakeholders y equipo técnico.
-* Diseño de flujos funcionales y procesos de trabajo.
+🌐 [albionprinter.com](https://albionprinter.com)
 
-**Rol:** Product Manager & Scrum Facilitator.
+**Mi participación: desarrollo backend y consultoría técnica.**
 
----
+- Diseño de la arquitectura y de la base de datos.
+- Autenticación con Discord y Supabase.
+- Integración con Patreon, bots de Discord y webhooks.
+- Definición de flujos de monetización y control de acceso.
+- Asesoramiento sobre desarrollo asistido por IA y calidad técnica.
 
-## TC Summit
+`Next.js` `TypeScript` `Supabase`
 
-🌐 https://tcsummit.net
+*Referencia disponible a pedido.*
 
-Landing page desarrollada para un evento tecnológico orientado a potenciales inversores.
+## 📂 Otros proyectos
 
-### Mi participación
+| Proyecto | Descripción | Tecnologías |
+| --- | --- | --- |
+| **Abrazo de Oso** ([sitio](https://www.abrazodeosotienda.com/)) | Tienda online con catálogo, carrito de consulta por WhatsApp y panel para gestionar productos, categorías, promociones y contenido. Preparada para varias tiendas con datos separados. | Next.js · TypeScript · TypeORM · PostgreSQL · Tailwind CSS · Zod · S3 |
+| **El Goce** | Sistema de radio online con sitio público, reproductor, programación y panel para administrar programas, episodios, playlist y grilla semanal. | Next.js · TypeScript · Prisma · PostgreSQL · Supabase · Tailwind CSS · S3 |
+| **Lexora** · Proyecto en equipo (Bootcamp) | Aplicación web para un estudio jurídico: casos y documentos compartidos, biblioteca de modelos y fuentes, y asistente con IA para completar escritos. Me encargué de la gestión del proyecto y participé en todas sus áreas. | Next.js · TypeScript · TypeORM · PostgreSQL · Tailwind CSS · Cloudflare R2 · Groq |
+| **Edualde** | Plataforma de seguimiento académico para reducir la deserción estudiantil. Como Product Manager y Scrum Facilitator: definición del MVP, requerimientos, historias de usuario y gestión del backlog. | Scrum |
+| **Fichita** | Registro de asistencia con código QR, gestión de empleados y turnos, reportes y verificación biométrica con passkeys. | Next.js · TypeScript · TypeORM · PostgreSQL · Supabase |
 
-* Desarrollo completo de la plataforma.
-* Modernización de propuesta visual inicial.
-* Implementación de formularios y optimización SEO.
-* Comunicación directa con el cliente.
-* Despliegue, mantenimiento y evolución continua.
+> 🔒 **Sobre el código:** los proyectos comerciales tienen repositorios privados. Para procesos de selección o evaluaciones técnicas puedo coordinar una demostración, respetando los acuerdos de confidencialidad.
 
-**Tecnologías:** Next.js, React, TypeScript y Tailwind CSS.
+## 🧠 Mi forma de trabajar
 
----
+- **Analítico:** antes de desarrollar, busco entender el problema, sus causas y las necesidades reales.
+- **Autodidacta:** investigo, aprendo herramientas nuevas y me adapto a cada proyecto.
+- **Práctico:** busco soluciones claras y sostenibles, evitando complejidad innecesaria.
 
-## Fichita
+Me interesa construir software que no solo funcione, sino que tenga un propósito claro y facilite el trabajo de quienes lo usan.
 
-Plataforma de gestión de asistencia y turnos diseñada para digitalizar procesos operativos.
+## 📫 Hablemos
 
-### Funcionalidades
+Estoy abierto a oportunidades laborales, colaboraciones y proyectos freelance.
 
-* Registro de asistencia mediante QR.
-* Gestión de empleados.
-* Reportes semanales y mensuales.
-* Historial de asistencias.
-* Sistema de roles y permisos.
-
-### Mi participación
-
-* Diseño de arquitectura.
-* Desarrollo Full Stack.
-* Implementación de autenticación y autorización.
-* Desarrollo de dashboards y reportes.
-* Diseño de flujos de asistencia y control horario.
-
-**Estado:** En pruebas con uso real.
-
----
-
-## 🎯 Áreas de Interés
-
-* Desarrollo Full Stack
-* Arquitectura de Software
-* Backend Development
-* Plataformas SaaS
-* APIs e Integraciones
-* Diseño de Productos Digitales
-* Optimización de Procesos
-* Product Development
-
----
-
-## 📫 Contacto
-
-📧 Email: [fariasvalentino25@gmail.com](mailto:fariasvalentino25@gmail.com)
-
-💼 LinkedIn: linkedin.com/in/valentino-farias
-
-🐙 GitHub: github.com/FValentino
-
-🌎 Resistencia, Chaco, Argentina
-
----
-
-> Construyendo productos digitales que combinan tecnología, negocio y experiencia de usuario.
+- **GitHub:** [@FValentino](https://github.com/FValentino)
+- **LinkedIn:** [Valentino Farías](https://www.linkedin.com/in/valentino-farias/)
+- **Email:** [fariasvalentino25@gmail.com](mailto:fariasvalentino25@gmail.com)
